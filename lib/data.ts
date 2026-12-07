@@ -1,6 +1,6 @@
 export const profile = {
   name: "Tanishq Kansal",
-  email: "contact@tanishqk.in",
+  email: "tanishq.kansal35@gmail.com",
   location: "Delhi, India",
   headline: "Managing Director, AxiomPrep · Academic Content Head, Examlytics",
   intro:
